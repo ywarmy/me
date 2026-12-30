@@ -644,7 +644,7 @@
     "name": "🎬猫眼资源",
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "auto",
-    "enabled": true,
+    "enabled": false,
     "priority": 81
   },
   {
